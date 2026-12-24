@@ -1,2 +1,0 @@
-# p-kcapkqeisqxnbp
-proposal
